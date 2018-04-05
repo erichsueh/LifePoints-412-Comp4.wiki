@@ -28,15 +28,15 @@ Our hypothesis is that our robot will be able to traverse around a map following
 Our approach was to use a side camera as well as a front camera. Therefore we would be able to detect the image using the side camera as well as still be able to navigate. 
 ![State machine here](https://cdn.discordapp.com/attachments/189921427716046848/431372538841661441/unknown.png)
 
-Localization:
+#Localization State:
 Localization is just supposed to spread ACM particles and then clear the cost map. ACM particles are where the robot thinks it's at. And as the robot move, it eliminates where it possibly could be, and the particles will converge on a spot. 
 
-Exploration:
+#Exploration State:
 Exploration is supposed to follow way points given just like in competition 3. The idea was that we could give it about 4 different way points for the robot to follow and travel close to the wall and therefore be able to detect the Easter eggs. 
 
-Found:
+#Found State:
 
-Sound:
+#Sound State:
 
 
 
