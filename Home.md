@@ -3,13 +3,9 @@ Welcome to the LifePoints-412-Comp4 wiki!
 ## Easter Lab Report
 
 ### Objective:
-The goal of this competition was to make a robot go around four pylons without hitting the cones or other things.
-The placed used as the competition ground is the second floor of CSC (computing science center)
-As shown by the picture below
-![Map of CSC](https://cdn.discordapp.com/attachments/189921427716046848/426253167626289152/unknown.png)
-
-The big red box is the area where the competition took place, and the yellow indicators are a rough estimate of where the pylons are.
-
+The goal of this competition was to make a robot go around the room searching for "easter eggs" once the easter egg is found, a specific sound was to play and dock in front of said object. The docking means that they have to approach the object and be within the box drawn on the floor. The pictures below show the two different "easter eggs" as well as the box. 
+![UA Logo](https://brainever.files.wordpress.com/2017/04/ua-1c-solid.jpg?w=322&h=421)
+![AR TAG](https://brainever.files.wordpress.com/2017/04/ar_tag.jpg?w=286&h=421)
 ### Background:
 In the real world., a robot is required to locate itself within a map and then plan its way to a set destination.
 We are trying to emulate both the mapping portion, as well as the cost planning portion and apply that upon our robot.
