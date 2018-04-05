@@ -6,6 +6,7 @@ Welcome to the LifePoints-412-Comp4 wiki!
 The goal of this competition was to make a robot go around the room searching for "easter eggs" once the easter egg is found, a specific sound was to play and dock in front of said object. The docking means that they have to approach the object and be within the box drawn on the floor. The pictures below show the two different "easter eggs" as well as the box. 
 ![UA Logo](https://brainever.files.wordpress.com/2017/04/ua-1c-solid.jpg?w=322&h=421)
 ![AR TAG](https://brainever.files.wordpress.com/2017/04/ar_tag.jpg?w=286&h=421)
+![Docking Schema](https://brainever.files.wordpress.com/2017/04/graph3.png?w=616)
 ### Background:
 In the real world., a robot is required to locate itself within a map and then plan its way to a set destination.
 We are trying to emulate both the mapping portion, as well as the cost planning portion and apply that upon our robot.
