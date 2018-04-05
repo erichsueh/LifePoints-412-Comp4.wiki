@@ -25,20 +25,20 @@ However, we shrunk the base down until it's only one layer, for both the camera 
 Our hypothesis is that our robot will be able to traverse around a map following any given waypoints in the correct order and that through this it will be able to avoid any obstacles that are provided in front of the robot, without a loss in localization or missing any of the given waypoints. This will be achieved by using two ROS packages, one that uses AMCL for route planning and determining where the robot is located within a given map, and the other allows for waypoint selection to occur in a simple manner, allowing one to select any path for the robot to follow. As well,  our hypothesis includes the robot being able to find a easter egg using the side camera with feature matching and be able to stop in front of the easter egg while playing a sound.
 
 ### Approach:
-Our approach was to use a side camera as well as a front camera. Therefore we would be able to detect the image using the side camera as well as still be able to navigate. 
+Our approach was to use a side camera as well as a front camera. Therefore we would be able to detect the image using the side camera as well as still be able to navigate. To solve this problem using both cameras, we used a four-state smach machine as seen below, beginning with localization.
 ![State machine here](https://cdn.discordapp.com/attachments/189921427716046848/431372538841661441/unknown.png)
 
 #### Localization State:
-Localization is just supposed to spread ACM particles and then clear the cost map. ACM particles are where the robot thinks it's at. And as the robot move, it eliminates where it possibly could be, and the particles will converge on a spot. 
+The localization state would begin by resetting the localization giving the robot to have an equal chance to be anywhere within the given space, before finding its specific location. Once this had been done, the robot would then rotate for a set time to determine what position the robot is in with a high probability. Once the robot had done this process, it would move to the exploration state.
 
 #### Exploration State:
-Exploration is supposed to follow way points given just like in competition 3. The idea was that we could give it about 4 different way points for the robot to follow and travel close to the wall and therefore be able to detect the Easter eggs. 
+Within the exploration state, we created four waypoints that were placed in the corners of the space, for planning traversal. The robot would then calculate which waypoint was closest to the robot once it was localized and move towards that waypoint before beginning its traversal. Once at the initial waypoint, we planned to have the robot move counter-clockwise through these waypoints maintaining a closeness to the wall as well as maintaining orthogonality between the side camera and the wall, to simplify the detection of the templates. As it explored it examined the images through the side camera and checked if they matched with a high enough percentage to move to the found state.
 
 #### Found State:
+Once the robot arrived in the found state our approach was to reduce the reliability on the vision of the robot, instead due to maintaining an orthogonality to the wall, once the template was centered in the image, it would rotate 90 degrees, and then move forward until the laser scan returned a low enough value to indicate that we were close enough to the wall to be within the square designated. Once this movement was completed it moved to the found state.
 
 #### Sound State:
-
-
+After the robot completed it's movement from the found state, it would complete a final image detection using the front camera, and determine whether the image more closely matched the U of A emblem or the AR tag. Once this was determined, it would then play the corresponding sound, rotate 180 degrees, before returning to the exploration state. This was done to prevent the robot from immediately detecting the tag again, as it would have no camera facing the wall, until the previous tag was out of view.
 
 ### Final Results:
  
