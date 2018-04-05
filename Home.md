@@ -25,6 +25,14 @@ However, we shrunk the base down until it's only one layer, for both the camera 
 Our hypothesis is that our robot will be able to traverse around a map following any given waypoints in the correct order and that through this it will be able to avoid any obstacles that are provided in front of the robot, without a loss in localization or missing any of the given waypoints. This will be achieved by using two ROS packages, one that uses AMCL for route planning and determining where the robot is located within a given map, and the other allows for waypoint selection to occur in a simple manner, allowing one to select any path for the robot to follow. As well,  our hypothesis includes the robot being able to find a easter egg using the side camera with feature matching and be able to stop in front of the easter egg while playing a sound.
 
 ### Approach:
+![State machine here](https://cdn.discordapp.com/attachments/189921427716046848/431372538841661441/unknown.png)
+Localization:
+
+Exploration:
+
+Found:
+
+Sound:
 
 
 
