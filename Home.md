@@ -48,7 +48,7 @@ Our robot performed extremely poorly, being unable to search within the space, f
 
 ### Analysis:
 
-
+The robot being unable to search within the space showed that, when designing a robot that needs to autonomously operate within a space, special attention needs to be paid to the development of the navigation as the entirety of the project will be dependent on the autonomous navigation. This also provided insight into the intricacies of localization and then navigation, by finding methods to counteract local minima within the localization procedure, by spreading particles ...
 
 
 ### Conclusion
