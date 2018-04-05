@@ -29,8 +29,10 @@ Our approach was to use a side camera as well as a front camera. Therefore we wo
 ![State machine here](https://cdn.discordapp.com/attachments/189921427716046848/431372538841661441/unknown.png)
 
 Localization:
+Localization is just supposed to spread ACM particles and then clear the cost map. ACM particles are where the robot thinks it's at. And as the robot move, it eliminates where it possibly could be, and the particles will converge on a spot. 
 
 Exploration:
+Exploration is supposed to follow way points given just like in competition 3. The idea was that we could give it about 4 different way points for the robot to follow and travel close to the wall and therefore be able to detect the Easter eggs. 
 
 Found:
 
