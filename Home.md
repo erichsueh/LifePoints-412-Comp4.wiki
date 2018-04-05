@@ -44,7 +44,10 @@ After the robot completed it's movement from the found state, it would complete 
  
 ![Poor Robot Map from Brainever's team](https://brainever.files.wordpress.com/2017/04/untitled-drawing-1.png)
 
+Our robot performed extremely poorly, being unable to search within the space, for all of the three trials. This provided little insight into the viability of the approach and we determine that these results are inconclusive of the approach, but using the current code that was used for the competition, that it has zero viability, as it does not provide a method for searching for the tags, in any designated way. For one of the trials, using a random walk, this provided other issues as it drove directly into walls, not allowing for relevant results. These results do however show the difficulties that can occur within localization and movement via waypoints. This competition also provided insight into some of the intricacies of Smach as there were scenarios in which the states would not change correctly, despite having the requirements filled for the transition.
+
 ### Analysis:
+
 
 
 
