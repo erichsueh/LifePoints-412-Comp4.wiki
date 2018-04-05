@@ -30,7 +30,7 @@ Our hypothesis is that our robot will be able to traverse around a map following
 
 ### Final Results:
  
-![Poor Robot Map](https://cdn.discordapp.com/attachments/189921427716046848/426254178990424065/unknown.png)
+![Poor Robot Map from Brainever's team](https://brainever.files.wordpress.com/2017/04/untitled-drawing-1.png)
 
 ### Analysis:
 
